@@ -30,4 +30,4 @@ The project was built by following the **CalmandCode** Food Ordering Website tut
 
 ## Disclaimer
 
-This repository is intended for educational and portfolio purposes. Credit for the original tutorial and starter template belongs to **Calm and Code**.
+This repository is intended for educational and portfolio purposes. Credit for the original tutorial and starter template belongs to **CalmandCode**.
